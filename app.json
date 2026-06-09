@@ -1,0 +1,27 @@
+{
+  "expo": {
+    "name": "Country Quiz",
+    "slug": "country-quiz-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#0A0E27"
+    },
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.countryquiz.app"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#0A0E27"
+      },
+      "package": "com.countryquiz.app"
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
